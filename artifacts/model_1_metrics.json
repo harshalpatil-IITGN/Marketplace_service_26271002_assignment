@@ -1,0 +1,250 @@
+{
+  "model_name": "Model_1_Logit_Full_MLE",
+  "method": "Maximum Likelihood Estimation via statsmodels Logit (newton)",
+  "train_samples": 63870,
+  "holdout_samples": 15600,
+  "log_likelihood": -39634.1,
+  "llr_pvalue": 0.0,
+  "pseudo_r2": 0.0467,
+  "roc_auc": 0.6525,
+  "pr_auc": 0.5677,
+  "brier_score": 0.2297,
+  "accuracy": 0.6215,
+  "precision": 0.5575,
+  "recall": 0.4698,
+  "f1_score": 0.5099,
+  "confusion_matrix": [
+    [
+      6625,
+      2438
+    ],
+    [
+      3466,
+      3071
+    ]
+  ],
+  "coefficients": [
+    {
+      "feature": "const",
+      "coef": -0.6301,
+      "std_err": 0.0086,
+      "z_stat": -73.2091,
+      "p_value": 0.0,
+      "odds_ratio": 0.5326
+    },
+    {
+      "feature": "orders_prev_6m",
+      "coef": 0.2959,
+      "std_err": 0.0242,
+      "z_stat": 12.2457,
+      "p_value": 0.0,
+      "odds_ratio": 1.3443
+    },
+    {
+      "feature": "spend_prev_6m",
+      "coef": -0.0122,
+      "std_err": 0.0251,
+      "z_stat": -0.4862,
+      "p_value": 0.62686,
+      "odds_ratio": 0.9879
+    },
+    {
+      "feature": "avg_basket_value_prev_6m",
+      "coef": -0.0024,
+      "std_err": 0.0165,
+      "z_stat": -0.1462,
+      "p_value": 0.88375,
+      "odds_ratio": 0.9976
+    },
+    {
+      "feature": "days_since_last_order",
+      "coef": -0.2821,
+      "std_err": 0.0222,
+      "z_stat": -12.6917,
+      "p_value": 0.0,
+      "odds_ratio": 0.7542
+    },
+    {
+      "feature": "has_prior_purchase",
+      "coef": -0.1439,
+      "std_err": 0.0195,
+      "z_stat": -7.3727,
+      "p_value": 0.0,
+      "odds_ratio": 0.866
+    },
+    {
+      "feature": "late_deliveries_prev_3m",
+      "coef": -0.3379,
+      "std_err": 0.0156,
+      "z_stat": -21.7097,
+      "p_value": 0.0,
+      "odds_ratio": 0.7132
+    },
+    {
+      "feature": "avg_days_late_prev_3m",
+      "coef": -0.0279,
+      "std_err": 0.0143,
+      "z_stat": -1.9494,
+      "p_value": 0.05125,
+      "odds_ratio": 0.9724
+    },
+    {
+      "feature": "hist_late_delivery_rate",
+      "coef": 0.0127,
+      "std_err": 0.0112,
+      "z_stat": 1.1305,
+      "p_value": 0.25827,
+      "odds_ratio": 1.0128
+    },
+    {
+      "feature": "tickets_prev_3m",
+      "coef": -0.1136,
+      "std_err": 0.0102,
+      "z_stat": -11.0949,
+      "p_value": 0.0,
+      "odds_ratio": 0.8926
+    },
+    {
+      "feature": "unresolved_tickets_at_cutoff",
+      "coef": -0.0018,
+      "std_err": 0.0092,
+      "z_stat": -0.1934,
+      "p_value": 0.84662,
+      "odds_ratio": 0.9982
+    },
+    {
+      "feature": "avg_feedback_rating_prev_6m",
+      "coef": 0.0005,
+      "std_err": 0.0093,
+      "z_stat": 0.0483,
+      "p_value": 0.96151,
+      "odds_ratio": 1.0005
+    },
+    {
+      "feature": "sessions_prev_1m",
+      "coef": 0.2643,
+      "std_err": 0.0099,
+      "z_stat": 26.581,
+      "p_value": 0.0,
+      "odds_ratio": 1.3025
+    },
+    {
+      "feature": "cart_events_prev_1m",
+      "coef": -0.0043,
+      "std_err": 0.0098,
+      "z_stat": -0.4364,
+      "p_value": 0.66257,
+      "odds_ratio": 0.9958
+    },
+    {
+      "feature": "outreach_prev_3m",
+      "coef": 0.0006,
+      "std_err": 0.0091,
+      "z_stat": 0.0642,
+      "p_value": 0.94884,
+      "odds_ratio": 1.0006
+    }
+  ],
+  "decile_gains": [
+    {
+      "decile": 1,
+      "customer_months": 1560,
+      "actual_purchasers": 1044,
+      "purchase_rate": 0.6692307692307692,
+      "min_score": 0.5243932943799514,
+      "max_score": 0.9037371373615739
+    },
+    {
+      "decile": 2,
+      "customer_months": 1560,
+      "actual_purchasers": 898,
+      "purchase_rate": 0.5756410256410256,
+      "min_score": 0.4619533994934837,
+      "max_score": 0.5243482413684972
+    },
+    {
+      "decile": 3,
+      "customer_months": 1560,
+      "actual_purchasers": 765,
+      "purchase_rate": 0.49038461538461536,
+      "min_score": 0.4188768332219289,
+      "max_score": 0.46194709730898714
+    },
+    {
+      "decile": 4,
+      "customer_months": 1560,
+      "actual_purchasers": 726,
+      "purchase_rate": 0.4653846153846154,
+      "min_score": 0.3847945435180929,
+      "max_score": 0.4188155175423682
+    },
+    {
+      "decile": 5,
+      "customer_months": 1560,
+      "actual_purchasers": 666,
+      "purchase_rate": 0.4269230769230769,
+      "min_score": 0.35438357864431674,
+      "max_score": 0.3847914583120584
+    },
+    {
+      "decile": 6,
+      "customer_months": 1560,
+      "actual_purchasers": 622,
+      "purchase_rate": 0.39871794871794874,
+      "min_score": 0.3244548547036747,
+      "max_score": 0.3543790672937161
+    },
+    {
+      "decile": 7,
+      "customer_months": 1560,
+      "actual_purchasers": 538,
+      "purchase_rate": 0.34487179487179487,
+      "min_score": 0.2915931795207977,
+      "max_score": 0.3244479759806385
+    },
+    {
+      "decile": 8,
+      "customer_months": 1560,
+      "actual_purchasers": 486,
+      "purchase_rate": 0.31153846153846154,
+      "min_score": 0.25650437493991796,
+      "max_score": 0.2915615840772162
+    },
+    {
+      "decile": 9,
+      "customer_months": 1560,
+      "actual_purchasers": 442,
+      "purchase_rate": 0.2833333333333333,
+      "min_score": 0.21683441546550364,
+      "max_score": 0.256483457885865
+    },
+    {
+      "decile": 10,
+      "customer_months": 1560,
+      "actual_purchasers": 350,
+      "purchase_rate": 0.22435897435897437,
+      "min_score": 0.03086060700484151,
+      "max_score": 0.21681779564986542
+    }
+  ],
+  "top_900_slot_monthly_performance": [
+    {
+      "month": "2025-10",
+      "slots": 900,
+      "actual_purchasers_captured": 539,
+      "capture_rate": 0.5988888888888889
+    },
+    {
+      "month": "2025-11",
+      "slots": 900,
+      "actual_purchasers_captured": 589,
+      "capture_rate": 0.6544444444444445
+    },
+    {
+      "month": "2025-12",
+      "slots": 900,
+      "actual_purchasers_captured": 562,
+      "capture_rate": 0.6244444444444445
+    }
+  ]
+}

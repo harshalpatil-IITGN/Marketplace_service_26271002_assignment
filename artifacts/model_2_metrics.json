@@ -1,0 +1,76 @@
+{
+  "model_name": "Model_2_Logit_Parsimonious_MLE",
+  "method": "Parsimonious MLE Logit with key features: orders_prev_6m, days_since_last_order, late_deliveries_prev_3m, tickets_prev_3m, sessions_prev_1m",
+  "train_samples": 63870,
+  "holdout_samples": 15600,
+  "log_likelihood": -39665.1,
+  "llr_pvalue": 0.0,
+  "pseudo_r2": 0.046,
+  "roc_auc": 0.6513,
+  "pr_auc": 0.5663,
+  "brier_score": 0.2298,
+  "accuracy": 0.6249,
+  "precision": 0.563,
+  "recall": 0.4689,
+  "f1_score": 0.5116,
+  "confusion_matrix": [
+    [
+      6684,
+      2379
+    ],
+    [
+      3472,
+      3065
+    ]
+  ],
+  "coefficients": [
+    {
+      "feature": "const",
+      "coef": -0.6295,
+      "std_err": 0.0086,
+      "z_stat": -73.1935,
+      "p_value": 0.0,
+      "odds_ratio": 0.5329
+    },
+    {
+      "feature": "orders_prev_6m",
+      "coef": 0.3016,
+      "std_err": 0.0113,
+      "z_stat": 26.7597,
+      "p_value": 0.0,
+      "odds_ratio": 1.3521
+    },
+    {
+      "feature": "days_since_last_order",
+      "coef": -0.1477,
+      "std_err": 0.0112,
+      "z_stat": -13.2077,
+      "p_value": 0.0,
+      "odds_ratio": 0.8627
+    },
+    {
+      "feature": "late_deliveries_prev_3m",
+      "coef": -0.3498,
+      "std_err": 0.0105,
+      "z_stat": -33.3552,
+      "p_value": 0.0,
+      "odds_ratio": 0.7048
+    },
+    {
+      "feature": "tickets_prev_3m",
+      "coef": -0.1126,
+      "std_err": 0.0098,
+      "z_stat": -11.5235,
+      "p_value": 0.0,
+      "odds_ratio": 0.8935
+    },
+    {
+      "feature": "sessions_prev_1m",
+      "coef": 0.2617,
+      "std_err": 0.0085,
+      "z_stat": 30.6658,
+      "p_value": 0.0,
+      "odds_ratio": 1.2992
+    }
+  ]
+}

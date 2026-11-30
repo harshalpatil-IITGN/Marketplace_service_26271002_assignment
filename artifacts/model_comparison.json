@@ -1,0 +1,35 @@
+[
+  {
+    "Model": "Rule-Based Baseline",
+    "Holdout ROC-AUC": 0.6202,
+    "Holdout PR-AUC": 0.5205,
+    "Brier Score": 0.243,
+    "Accuracy": 0.514,
+    "Precision": 0.4564,
+    "Recall": 0.8365,
+    "F1 Score": 0.5906,
+    "Pseudo R-Squared": "N/A (Heuristic)"
+  },
+  {
+    "Model": "Model 1: Full Logit (14 Features)",
+    "Holdout ROC-AUC": 0.6525,
+    "Holdout PR-AUC": 0.5677,
+    "Brier Score": 0.2297,
+    "Accuracy": 0.6215,
+    "Precision": 0.5575,
+    "Recall": 0.4698,
+    "F1 Score": 0.5099,
+    "Pseudo R-Squared": 0.0467
+  },
+  {
+    "Model": "Model 2: Parsimonious Logit (5 Core Features)",
+    "Holdout ROC-AUC": 0.6513,
+    "Holdout PR-AUC": 0.5663,
+    "Brier Score": 0.2298,
+    "Accuracy": 0.6249,
+    "Precision": 0.563,
+    "Recall": 0.4689,
+    "F1 Score": 0.5116,
+    "Pseudo R-Squared": 0.046
+  }
+]

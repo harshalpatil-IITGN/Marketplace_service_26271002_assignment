@@ -1,0 +1,42 @@
+{
+  "model_name": "Baseline_Rule_Model",
+  "description": "Operational rule heuristic combining recency/frequency rules and service failure thresholds.",
+  "holdout_samples": 15600,
+  "roc_auc": 0.6202,
+  "pr_auc": 0.5205,
+  "brier_score": 0.243,
+  "accuracy": 0.514,
+  "precision": 0.4564,
+  "recall": 0.8365,
+  "f1_score": 0.5906,
+  "confusion_matrix": [
+    [
+      2551,
+      6512
+    ],
+    [
+      1069,
+      5468
+    ]
+  ],
+  "top_900_slot_monthly_performance": [
+    {
+      "month": "2025-10",
+      "slots": 900,
+      "actual_purchasers_captured": 301,
+      "capture_rate": 0.33444444444444443
+    },
+    {
+      "month": "2025-11",
+      "slots": 900,
+      "actual_purchasers_captured": 310,
+      "capture_rate": 0.34444444444444444
+    },
+    {
+      "month": "2025-12",
+      "slots": 900,
+      "actual_purchasers_captured": 264,
+      "capture_rate": 0.29333333333333333
+    }
+  ]
+}
